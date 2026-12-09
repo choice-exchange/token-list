@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "dINJ",
+  "name": "Dojo Staked INJ",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj134wfjutywny9qnyux2xgdmm0hfj7mwpl39r3r9",
+    "cw20": "inj134wfjutywny9qnyux2xgdmm0hfj7mwpl39r3r9"
+  },
+  "logo": "dinj.png",
+  "tags": [
+    "liquid-staking"
+  ]
+}

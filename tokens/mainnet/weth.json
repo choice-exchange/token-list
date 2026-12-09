@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "wETH",
+  "name": "Wrapped Ethereum",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "evm": "0xa407A455613dB1f88e8E8eD330F31a4cA531C1eD"
+  },
+  "logo": "weth.png",
+  "coingeckoId": "ethereum"
+}

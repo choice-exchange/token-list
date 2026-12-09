@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "CULT",
+  "name": "Cult of Anons",
+  "decimals": 18,
+  "forms": {
+    "bank": "erc20:0xdEE6087768357313Bd724A28b8326D6656f2Be00",
+    "evm": "0xdEE6087768357313Bd724A28b8326D6656f2Be00"
+  },
+  "logo": "cult.png",
+  "links": {
+    "twitter": "https://x.com/xCultofAnons"
+  },
+  "description": "The official token for the Cult of Anons: the biggest community on Injective."
+}

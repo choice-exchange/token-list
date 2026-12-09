@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "USD1",
+  "name": "World Liberty Financial USD",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0x8d0D000Ee44948FC98c9B98A4FA4921476f08B0d"
+  },
+  "logo": "usd1.png",
+  "coingeckoId": "usd1-wlfi",
+  "tags": [
+    "stablecoin"
+  ]
+}

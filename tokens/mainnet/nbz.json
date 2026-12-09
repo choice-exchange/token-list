@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "NBZ",
+  "name": "Ninja Blaze Token",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1llr45x92t7jrqtxvc02gpkcqhqr82dvyzkr4mz/NBZ"
+  },
+  "logo": "nbz.png"
+}

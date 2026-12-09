@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "SPUUN",
+  "name": "SPUUN",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1flkktfvf8nxvk300f2z3vxglpllpw59c563pk7/SPUUN"
+  },
+  "logo": "spuun.png"
+}

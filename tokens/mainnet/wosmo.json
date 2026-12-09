@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "WOSMO",
+  "name": "Wosmo",
+  "decimals": 6,
+  "decimalsNote": "No chain states them: Osmosis's bank metadata lists only the base unit. 6 per Osmosis's asset list and injective-lists.",
+  "forms": {
+    "bank": "ibc/DD648F5D3CDA56D0D8D8820CF703D246B9FC4007725D8B38D23A21FF1A1477E3"
+  },
+  "logo": "wosmo.png"
+}

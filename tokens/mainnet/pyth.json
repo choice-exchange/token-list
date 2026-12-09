@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "PYTH",
+  "name": "Pyth Network",
+  "decimals": 6,
+  "decimalsNote": "PYTH has 6 decimals on Solana, and Wormhole carries it unchanged (its cap is 8).",
+  "forms": {
+    "bank": "ibc/F3330C1B8BD1886FE9509B94C7B5398B892EA41420D2BC0B7C6A53CB8ED761D6"
+  },
+  "logo": "pyth.png",
+  "coingeckoId": "pyth-network"
+}

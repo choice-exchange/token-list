@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "COKE",
+  "name": "Cocaine",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj14eaxewvy7a3fk948c3g3qham98mcqpm8v5y0dp",
+    "cw20": "inj14eaxewvy7a3fk948c3g3qham98mcqpm8v5y0dp"
+  },
+  "logo": "coke.png"
+}

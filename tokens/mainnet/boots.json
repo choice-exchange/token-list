@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "BOOTS",
+  "name": "Boots the cat",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj13j2rpnlwl30c02d4pzukykwfeyyhelvry9cqte/shroom_114_955c7968a51e189a",
+    "evm": "0xF4e1255052CDc86ca7EB5f2DcE3dC9dD5D9CfA05"
+  },
+  "logo": "boots.png",
+  "tags": [
+    "launchpad"
+  ],
+  "description": "trippy's cat, the chillest cat"
+}

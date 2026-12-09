@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "BLACK",
+  "name": "BLACK",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj16eckaf75gcu9uxdglyvmh63k9t0l7chd0qmu85/black"
+  },
+  "logo": "black.png"
+}

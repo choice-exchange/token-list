@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "LINK",
+  "name": "Chainlink",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0x514910771AF9Ca656af840dff83E8264EcF986CA",
+    "evm": "0x9c36F849eE6EFCd20FEBA9A53d8B16ACefe595bF"
+  },
+  "logo": "link.png",
+  "coingeckoId": "chainlink"
+}

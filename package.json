@@ -1,0 +1,26 @@
+{
+  "name": "@choice-exchange/token-list",
+  "private": true,
+  "type": "module",
+  "description": "The tokens Choice vouches for on Injective, and the ones it flags.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "tsc -p .",
+    "test": "node --test \"test/*.test.ts\"",
+    "validate": "node scripts/validate.ts",
+    "format": "node scripts/validate.ts --write",
+    "chain": "node scripts/check-chain.ts",
+    "build": "node scripts/build.ts"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.4.0",
+    "@scure/base": "2.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "7.0.2"
+  }
+}

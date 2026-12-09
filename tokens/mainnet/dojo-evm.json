@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "DOJO",
+  "name": "DojoFun",
+  "decimals": 18,
+  "forms": {
+    "bank": "erc20:0xe5970650A11F1bD3D713C55500111F5Fe090826C",
+    "evm": "0xe5970650A11F1bD3D713C55500111F5Fe090826C"
+  },
+  "links": {
+    "website": "https://www.dojofun.xyz/",
+    "twitter": "https://x.com/Dojodotfamily"
+  },
+  "description": "Markets enter the Dojo. Pair your coin with crypto, memes or stocks on @Injective Pick the pair. Open the market.",
+  "alike": [
+    "dojo-cw20"
+  ]
+}

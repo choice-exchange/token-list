@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "SAGA",
+  "name": "Saga",
+  "decimals": 6,
+  "forms": {
+    "bank": "ibc/AF921F0874131B56897A11AA3F33D5B29CD9C147A1D7C37FE8D918CB420956B2"
+  },
+  "logo": "saga.png",
+  "coingeckoId": "saga-2"
+}

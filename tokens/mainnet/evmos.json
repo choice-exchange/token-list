@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "EVMOS",
+  "name": "Evmos",
+  "decimals": 18,
+  "forms": {
+    "bank": "ibc/16618B7F7AC551F48C057A13F4CA5503693FBFF507719A85BC6876B8BD75F821"
+  },
+  "logo": "evmos.png",
+  "coingeckoId": "evmos"
+}

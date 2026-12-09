@@ -1,0 +1,136 @@
+# A merge to main is a release: when the list changed, build it, version it against the last
+# release, tag the commit, and publish the files with a Sigstore provenance attestation.
+#
+# Apps read https://github.com/choice-exchange/token-list/releases/latest/download/<file>, or a
+# pinned version's files. Logo URIs name the release's commit, so they never move.
+#
+#   build    read-only: validate, check the changed tokens against the chain, build
+#   publish  holds the write token; runs none of the repo's code, only attests and uploads
+#            what build made
+name: release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    outputs:
+      changed: ${{ steps.build.outputs.changed }}
+      tag: ${{ steps.build.outputs.tag }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+
+      - run: npm ci --ignore-scripts
+      - run: npm run validate
+
+      - name: The last release
+        id: prev
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p prev
+          tag=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName 2>/dev/null || true)
+          if [ -n "$tag" ]; then
+            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern mainnet.json --pattern testnet.json --dir prev
+          fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+
+      # What's new since the last release meets the chain again before it ships; the first
+      # release checks everything.
+      - name: Chain check
+        env:
+          SINCE: ${{ steps.prev.outputs.tag }}
+        run: |
+          set -euo pipefail
+          if [ -n "$SINCE" ]; then
+            node scripts/check-chain.ts --since "$SINCE"
+          else
+            node scripts/check-chain.ts
+          fi
+
+      - name: Build
+        id: build
+        run: |
+          set -euo pipefail
+          node scripts/build.ts --out dist --prev prev --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_SHA" \
+            --timestamp "$(TZ=UTC git log -1 --date=format-local:%Y-%m-%dT%H:%M:%SZ --format=%cd)"
+
+      - if: steps.build.outputs.changed == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release
+          path: |
+            dist/*.json
+            dist/SHA256SUMS
+            dist/NOTES.md
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: build
+    if: needs.build.outputs.changed == 'true'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write # the tag and release
+      id-token: write # Sigstore
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release
+          path: dist
+
+      # A later merge's run builds everything since the last release; an older run that
+      # finds main moved on publishes nothing.
+      - name: Still main's head
+        id: head
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          head=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [ "$head" = "$GITHUB_SHA" ]; then
+            echo "current=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::main is at $head now; its run publishes"
+            echo "current=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - if: steps.head.outputs.current == 'true'
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: |
+            dist/*.json
+            dist/SHA256SUMS
+
+      - if: steps.head.outputs.current == 'true'
+        name: Tag and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.build.outputs.tag }}
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          (cd dist && sha256sum --check --strict SHA256SUMS)
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$TAG" \
+            --notes-file dist/NOTES.md dist/*.json dist/SHA256SUMS

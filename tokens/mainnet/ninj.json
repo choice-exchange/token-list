@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "nINJ",
+  "name": "nINJ",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj13xlpypcwl5fuc84uhqzzqumnrcfpptyl6w3vrf",
+    "cw20": "inj13xlpypcwl5fuc84uhqzzqumnrcfpptyl6w3vrf"
+  },
+  "logo": "ninj.png",
+  "alike": [
+    "ninj-neptune"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "WINJ",
+  "name": "Wrapped INJ",
+  "decimals": 18,
+  "forms": {
+    "bank": "erc20:0x0000000088827d2d103ee2d9A6b781773AE03FfB",
+    "evm": "0x0000000088827d2d103ee2d9A6b781773AE03FfB"
+  },
+  "logo": "winj.png",
+  "coingeckoId": "injective-protocol",
+  "wraps": "inj",
+  "tags": [
+    "wrapped"
+  ],
+  "alike": [
+    "inj"
+  ]
+}

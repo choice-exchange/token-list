@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "NONJA",
+  "name": "nonja",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj1fu5u29slsg2xtsj7v5la22vl4mr4ywl7wlqeck",
+    "evm": "0x0d2c929993a713e72817bB496afc2854296C7f7e",
+    "cw20": "inj1fu5u29slsg2xtsj7v5la22vl4mr4ywl7wlqeck"
+  },
+  "logo": "nonja.png",
+  "coingeckoId": "nonja"
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "NINJA",
+  "name": "Dog Wif Nunchucks",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1xtel2knkt8hmc9dnzpjz6kdmacgcfmlv5f308w/ninja",
+    "evm": "0x6573Cb0942c57d43DD01228284c5b0541e348921"
+  },
+  "logo": "ninja.png",
+  "coingeckoId": "dog-wif-nuchucks"
+}

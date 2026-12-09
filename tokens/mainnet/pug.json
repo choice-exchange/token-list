@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "PUG",
+  "name": "Puggo",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0xf9a06dE3F6639E6ee4F079095D5093644Ad85E8b"
+  },
+  "logo": "pug.png"
+}

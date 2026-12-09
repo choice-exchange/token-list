@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "POOR",
+  "name": "POOR",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj18xsczx27lanjt40y9v79q0v57d76j2s8ctj85x/POOR"
+  },
+  "logo": "poor.png"
+}

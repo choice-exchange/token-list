@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "JNI",
+  "name": "JNI",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj1fefpnm6pklz3av6zzjmr5z070779a9m4sx384v/jni"
+  },
+  "logo": "jni.png"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "LVN",
+  "name": "Levana",
+  "decimals": 6,
+  "forms": {
+    "bank": "ibc/4971C5E4786D5995EC7EF894FCFA9CF2E127E95D5D53A982F6A062F3F410EDB8"
+  },
+  "logo": "lvn.png",
+  "coingeckoId": "levana-protocol"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "stATOM",
+  "name": "Stride Staked ATOM",
+  "decimals": 6,
+  "forms": {
+    "bank": "ibc/A8F39212ED30B6A8C2AC736665835720D3D7BE4A1D18D68566525EC25ECF1C9B"
+  },
+  "logo": "statom.png",
+  "coingeckoId": "stride-staked-atom",
+  "tags": [
+    "liquid-staking"
+  ]
+}

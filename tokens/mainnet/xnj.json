@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "XNJ",
+  "name": "xNinja.Tech Token",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj17pgmlk6fpfmqyffs205l98pmnmp688mt0948ar",
+    "cw20": "inj17pgmlk6fpfmqyffs205l98pmnmp688mt0948ar"
+  },
+  "logo": "xnj.png"
+}

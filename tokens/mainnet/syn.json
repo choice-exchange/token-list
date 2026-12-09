@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "SYN",
+  "name": "Galactic Syndicate",
+  "decimals": 6,
+  "decimalsNote": "No chain states them: its bank metadata is empty. 6 per injective-lists and Choice v1.",
+  "forms": {
+    "bank": "factory/inj1a6xdezq7a94qwamec6n6cnup02nvewvjtz6h6e/SYN"
+  },
+  "logo": "syn.png"
+}

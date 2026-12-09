@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "OYCI",
+  "name": "Oyster Cage Initiative",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1jdt04erw6jdmh6c939u87kldf3mvvmkedsjp3w/OYCI"
+  },
+  "logo": "oyci.png"
+}

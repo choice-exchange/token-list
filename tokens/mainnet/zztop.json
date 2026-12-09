@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "ZZTOP",
+  "name": "ZZ Top",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj13j2rpnlwl30c02d4pzukykwfeyyhelvry9cqte/shroom_157_99c09d972f9c1f79",
+    "evm": "0x12e7Bf54E22939714Ad2BeAD9A2F7A7CecAEFfC4"
+  },
+  "logo": "zztop.png",
+  "tags": [
+    "launchpad"
+  ],
+  "links": {
+    "website": "https://zztop.lol",
+    "telegram": "https://t.me/zztop_lol"
+  },
+  "description": "Let's celebrate all the arbers on injective. Other chains have MEV gas wars. Injective due to its bech32 address sorting has zzzzz wars."
+}

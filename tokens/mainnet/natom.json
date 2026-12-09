@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "nATOM",
+  "name": "Neptune Receipt ATOM",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj16jf4qkcarp3lan4wl2qkrelf4kduvvujwg0780",
+    "cw20": "inj16jf4qkcarp3lan4wl2qkrelf4kduvvujwg0780"
+  },
+  "logo": "natom.png"
+}

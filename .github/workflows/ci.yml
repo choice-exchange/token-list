@@ -1,0 +1,80 @@
+# Every pull request and push to main. Runs with a read-only token and no secrets.
+#
+#   tooling  the change's own code: types and tests
+#   data     the change's token files and logos, judged by MAIN's rules and checked against the
+#            chain: a pull request can't loosen the checks its own files face. A change to the
+#            rules lands first, on its own; files that need it follow.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tooling:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+
+      - run: npm ci --ignore-scripts
+      - run: npm run check
+      - run: npm test
+
+  data:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: The change's files
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: data
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: The rules on the base branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: rules
+          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+
+      # Until main has rules of its own (the first pull request), the change's rules judge it.
+      - name: Pick the rules
+        id: rules
+        run: |
+          if [ -f rules/scripts/validate.ts ] && [ -f rules/package-lock.json ]; then
+            echo "dir=rules" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::main has no rules yet; using the pull request's own"
+            echo "dir=data" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install the rules
+        working-directory: ${{ steps.rules.outputs.dir }}
+        run: npm ci --ignore-scripts
+
+      - name: Validate the files
+        env:
+          RULES: ${{ steps.rules.outputs.dir }}
+        run: node "$RULES/scripts/validate.ts" --root data
+
+      # The pull request's tokens; main gets the whole list nightly and at each release.
+      - name: Chain check of the changed tokens
+        if: github.event_name == 'pull_request'
+        env:
+          RULES: ${{ steps.rules.outputs.dir }}
+          BASE: origin/${{ github.base_ref }}
+        run: node "$RULES/scripts/check-chain.ts" --root data --since "$BASE"

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "WKLAY",
+  "name": "Wrapped Klay (Wormhole)",
+  "decimals": 8,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj14cl67lprqkt3pncjav070gavaxslc0tzpc56f4",
+    "cw20": "inj14cl67lprqkt3pncjav070gavaxslc0tzpc56f4"
+  },
+  "logo": "wklay.png",
+  "coingeckoId": "klay-token"
+}

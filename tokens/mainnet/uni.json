@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "UNI",
+  "name": "Uniswap",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984"
+  },
+  "logo": "uni.png",
+  "coingeckoId": "uniswap"
+}

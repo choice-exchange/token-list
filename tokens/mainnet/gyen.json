@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "GYEN",
+  "name": "GMO JPY",
+  "decimals": 6,
+  "forms": {
+    "bank": "peggy0xC08512927D12348F6620a698105e1BAac6EcD911"
+  },
+  "logo": "gyen.png",
+  "coingeckoId": "gyen",
+  "tags": [
+    "stablecoin"
+  ]
+}

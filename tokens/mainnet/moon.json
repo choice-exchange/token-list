@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "MOON",
+  "name": "Mushmoon",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj13j2rpnlwl30c02d4pzukykwfeyyhelvry9cqte/shroom_1_391dfd403560de90",
+    "evm": "0x4427306ABC2BDc888ca578540318dfAB8E308DF2"
+  },
+  "logo": "moon.png",
+  "tags": [
+    "launchpad"
+  ],
+  "links": {
+    "website": "https://mushmooninj.com/",
+    "twitter": "https://x.com/MushmoonINJ"
+  },
+  "description": "The first token ever created on Shroompad."
+}

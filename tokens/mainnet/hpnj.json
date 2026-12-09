@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "HPNJ",
+  "name": "Hyper Ninja Token",
+  "decimals": 8,
+  "forms": {
+    "bank": "factory/inj1ng84mfnq4z4tuh0cd7a28x0hxw75vxcm70ls9q/HPNJ"
+  },
+  "logo": "hpnj.png"
+}

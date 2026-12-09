@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "BERB",
+  "name": "canary in a coal mine",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj13j2rpnlwl30c02d4pzukykwfeyyhelvry9cqte/shroom_11_273ee1ea53abbcad",
+    "evm": "0x561b1E4EF472120aF5411c955f4C4F86C00A86a2"
+  },
+  "logo": "berb.png",
+  "tags": [
+    "launchpad"
+  ],
+  "description": "The canary bird is Injective’s true OG mascot. Back in 2021 they dropped the Canary Chain — a “canary in the coal mine” play that let them battle-test the live network with real funds and safety rails, exactly like the bird warning miners before the gas hits."
+}

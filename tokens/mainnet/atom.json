@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "ATOM",
+  "name": "Cosmos",
+  "decimals": 6,
+  "forms": {
+    "bank": "ibc/C4CFF46FD6DE35CA4CF4CE031E643C8FDC9BA4B99AE598E9B0ED98FE3A2319F9",
+    "evm": "0x67F24D38c67E047ad0e7824AFdAeE1CA53Ade7E8"
+  },
+  "logo": "atom.png",
+  "coingeckoId": "cosmos"
+}

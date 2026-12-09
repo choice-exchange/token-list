@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "OMNI",
+  "name": "Omni Network",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0x36E66fbBce51e4cD5bd3C62B637Eb411b18949D4"
+  },
+  "logo": "omni.png",
+  "coingeckoId": "omni-network"
+}

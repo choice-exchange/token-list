@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "ASTRO",
+  "name": "ASTRO",
+  "decimals": 6,
+  "decimalsNote": "The CW20 terra1nsuqsk6kh58ulczatwev87ttq2z6r3pusulg9r24mfj2fvtzd4uq3exn26 on Terra states 6 in its token_info (read 2026-12-09).",
+  "forms": {
+    "bank": "ibc/EBD5A24C554198EBAF44979C5B4D2C2D312E6EBAB71962C92F735499C7575839"
+  },
+  "logo": "astro-terra.png",
+  "coingeckoId": "astroport-fi",
+  "alike": [
+    "astro-neutron"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "SOMM",
+  "name": "Sommelier",
+  "decimals": 6,
+  "forms": {
+    "bank": "ibc/34346A60A95EB030D62D6F5BDD4B745BE18E8A693372A8A347D5D53DBBB1328B"
+  },
+  "logo": "somm.png",
+  "coingeckoId": "sommelier"
+}

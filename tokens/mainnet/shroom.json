@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "SHROOM",
+  "name": "shroomin",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj1300xcg9naqy00fujsr9r8alwk7dh65uqu87xm8",
+    "evm": "0x4e03d02Ac621c7c18A906a482Efe9c492D06Cd8D",
+    "cw20": "inj1300xcg9naqy00fujsr9r8alwk7dh65uqu87xm8"
+  },
+  "logo": "shroom.png"
+}

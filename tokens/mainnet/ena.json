@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "ENA",
+  "name": "Ethena",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0x57e114B691Db790C35207b2e685D4A43181e6061"
+  },
+  "logo": "ena.png",
+  "coingeckoId": "ethena"
+}

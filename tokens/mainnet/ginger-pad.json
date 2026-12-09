@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "GINGER",
+  "name": "injective cat",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj13j2rpnlwl30c02d4pzukykwfeyyhelvry9cqte/shroom_7_1a95b118de1e806b",
+    "evm": "0x9Cf3eB498b216171e1F9b45A248E526D4e7fcc7E"
+  },
+  "logo": "ginger-pad.png",
+  "tags": [
+    "launchpad"
+  ],
+  "links": {
+    "twitter": "https://x.com/ericinjective/status/1736934143819391277?s=46&t=RtJhBxmWNgbKC3vSL9_L0g"
+  },
+  "description": "eric chen's cat",
+  "alike": [
+    "ginger-factory"
+  ]
+}

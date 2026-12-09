@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "SAI",
+  "name": "ShroomAI",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj10aa0h5s0xwzv95a8pjhwluxcm5feeqygdk3lkm/SAI",
+    "evm": "0x8Dc3ECb97E6E5f08cd490bA3089DA0BB9D59ccB4"
+  },
+  "logo": "sai.png"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "hINJ",
+  "name": "Hydro Wrapped INJ",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj1hdvy6tl89llqy3ze8lv6mz5qh66sx9enn0jxg6/inj1mz7mfhgx8tuvjqut03qdujrkzwlx9xhcj6yldc",
+    "cw20": "inj1mz7mfhgx8tuvjqut03qdujrkzwlx9xhcj6yldc"
+  },
+  "logo": "hinj.png",
+  "tags": [
+    "liquid-staking"
+  ]
+}

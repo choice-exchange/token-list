@@ -1,0 +1,43 @@
+# A pull request from outside the organization changes token files and logos only. Code,
+# workflows and the schema change by maintainers.
+#
+# pull_request_target runs this file as main has it, so a pull request can't edit the check
+# away. It reads the pull request's file list from the API and never checks out or runs the
+# pull request's code.
+name: scope
+
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize, edited]
+
+permissions: {}
+
+jobs:
+  scope:
+    runs-on: ubuntu-24.04
+    permissions:
+      pull-requests: read
+    steps:
+      - name: Only tokens/ and logos/
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ASSOCIATION: ${{ github.event.pull_request.author_association }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          case "$ASSOCIATION" in
+            OWNER | MEMBER | COLLABORATOR)
+              echo "A maintainer's pull request: any file."
+              exit 0
+              ;;
+          esac
+          # Each path JSON-quoted: a file name can't reach the log as a workflow command.
+          gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR/files" \
+            --jq '.[] | .filename, (.previous_filename // empty) | @json' > files
+          if grep -Ev '^"(tokens|logos)/(mainnet|testnet)/[A-Za-z0-9._-]+"$' files > outside; then
+            echo "Outside tokens/ and logos/:"
+            cat outside
+            echo "::error::A contributor's pull request changes token files and logos only. Ask a maintainer for anything else."
+            exit 1
+          fi
+          echo "$(wc -l < files) file(s), all token files and logos."

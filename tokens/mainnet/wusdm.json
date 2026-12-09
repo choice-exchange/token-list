@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "wUSDM",
+  "name": "Wrapped USDM",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0x57F5E098CaD7A3D1Eed53991D4d66C45C9AF7812"
+  },
+  "logo": "wusdm.png",
+  "coingeckoId": "wrapped-usdm"
+}

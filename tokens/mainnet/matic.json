@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "MATIC",
+  "name": "Polygon",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0x7D1AfA7B718fb893dB30A3aBc0Cfc608AaCfeBB0"
+  },
+  "logo": "matic.png",
+  "coingeckoId": "matic-network"
+}

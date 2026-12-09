@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "CYGNX",
+  "name": "CygnusPerps",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1cygx3qepe2za57pcklr8r2wkvn73qaryfx59ej/CYGNX"
+  },
+  "logo": "cygnx.png"
+}

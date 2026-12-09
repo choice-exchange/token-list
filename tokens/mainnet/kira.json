@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "KIRA",
+  "name": "KIRA",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1xy3kvlr4q4wdd6lrelsrw2fk2ged0any44hhwq/KIRA",
+    "evm": "0x68565Cc6fBf4BDc7F4740d419d26Fe6Dc5D2f02E"
+  },
+  "logo": "kira.png",
+  "coingeckoId": "kira-the-injective-cat"
+}

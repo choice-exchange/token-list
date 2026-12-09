@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "USDClegacy",
+  "name": "USD Coin (Peggy)",
+  "decimals": 6,
+  "forms": {
+    "bank": "peggy0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+  },
+  "logo": "usdclegacy.png",
+  "coingeckoId": "usd-coin",
+  "tags": [
+    "stablecoin"
+  ],
+  "alike": [
+    "axlusdc",
+    "usdc",
+    "usdcet",
+    "usdcnb"
+  ]
+}

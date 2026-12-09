@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "HUAHUA",
+  "name": "Chihuahua",
+  "decimals": 6,
+  "forms": {
+    "bank": "ibc/E7807A46C0B7B44B350DA58F51F278881B863EC4DCA94635DAB39E52C30766CB"
+  },
+  "logo": "huahua.png",
+  "coingeckoId": "chihuahua-token"
+}

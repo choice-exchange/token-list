@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "PIP",
+  "name": "Pip",
+  "decimals": 18,
+  "forms": {
+    "bank": "erc20:0x3856aB1462eF49A6cD2A861179a2f7f9f201C01A",
+    "evm": "0x3856aB1462eF49A6cD2A861179a2f7f9f201C01A"
+  },
+  "logo": "pip.png",
+  "links": {
+    "website": "https://piponsprout.com/",
+    "twitter": "https://x.com/piponsprout",
+    "telegram": "https://t.me/+edqSSEMyxK1jNzdi"
+  },
+  "description": "Every Sprout starts as a Pip."
+}

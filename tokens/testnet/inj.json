@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "INJ",
+  "name": "Injective",
+  "decimals": 18,
+  "forms": {
+    "bank": "inj"
+  }
+}

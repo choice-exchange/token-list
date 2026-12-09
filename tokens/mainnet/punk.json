@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "PUNK",
+  "name": "Punk Token",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj1wmrzttj7ms7glplek348vedx4v2ls467n539xt",
+    "cw20": "inj1wmrzttj7ms7glplek348vedx4v2ls467n539xt"
+  },
+  "logo": "punk.png"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "USDY",
+  "name": "Ondo US Dollar Yield",
+  "decimals": 18,
+  "forms": {
+    "bank": "ibc/93EAE5F9D6C14BFAC8DD1AFDBE95501055A7B22C5D8FA8C986C31D6EFADCA8A9"
+  },
+  "logo": "usdy.png",
+  "coingeckoId": "ondo-us-dollar-yield",
+  "tags": [
+    "stablecoin"
+  ]
+}

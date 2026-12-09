@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "XRP",
+  "name": "Ripple",
+  "decimals": 18,
+  "forms": {
+    "bank": "ibc/C3F872E2DF65D066215F3D61364A7D5342784DAB2A5B0441B9B558D692802902"
+  },
+  "logo": "xrp.png",
+  "coingeckoId": "ripple"
+}
