@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "ARST",
+  "name": "ARST Finance",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1aegme2dcy3dvk0v22wxdgd9609shyy2pgyh2kk/arst"
+  },
+  "logo": "arst.png"
+}

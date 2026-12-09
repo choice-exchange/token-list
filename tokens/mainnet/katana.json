@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "KATANA",
+  "name": "Dog Wif Katana",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1vwn4x08hlactxj3y3kuqddafs2hhqzapruwt87/katana"
+  },
+  "logo": "katana.png",
+  "coingeckoId": "dogwifkatana"
+}

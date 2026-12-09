@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "flagged",
+  "symbol": "SPROUT",
+  "name": "Sprout Coin",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj13j2rpnlwl30c02d4pzukykwfeyyhelvry9cqte/shroom_217_117f439039b33d66",
+    "evm": "0x88C04c8Ab446A5457ed3228B3383CD1f3d9d9D13"
+  },
+  "impersonates": "sprout",
+  "reason": "A launchpad token named, described and linked as SPROUT, the Sprout launchpad's own token, which is the verified sprout."
+}

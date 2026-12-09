@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "BALLZ",
+  "name": "Balls of Nonja",
+  "decimals": 18,
+  "forms": {
+    "bank": "erc20:0x8004EE309a84dFa63500b33aE5e61B7a690a68D8",
+    "evm": "0x8004EE309a84dFa63500b33aE5e61B7a690a68D8"
+  },
+  "logo": "ballz.png",
+  "links": {
+    "website": "https://www.nonja.xyz/",
+    "twitter": "https://x.com/nonja_inj",
+    "telegram": "https://t.me/nonja_inj"
+  },
+  "description": "Relaunch of the tribute token to $Nonja, the greatest Meme-Testicle on the injective chain. The chain for finance and $nonjas 1bil mc soon to come."
+}

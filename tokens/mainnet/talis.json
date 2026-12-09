@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "TALIS",
+  "name": "Talis",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1maeyvxfamtn8lfyxpjca8kuvauuf2qeu6gtxm3/Talis",
+    "evm": "0xB1D265b1DdDfc7De6401FBFee431e5482257Fa3A"
+  },
+  "logo": "talis.png",
+  "coingeckoId": "talis-protocol"
+}

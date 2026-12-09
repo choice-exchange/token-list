@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "1MORE",
+  "name": "Take A Seat",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj13j2rpnlwl30c02d4pzukykwfeyyhelvry9cqte/shroom_138_6ca83fb780d3f27e",
+    "evm": "0xC790291d4d956d310186701aD344F1083C8DB2cE"
+  },
+  "logo": "1more.png",
+  "tags": [
+    "launchpad"
+  ],
+  "links": {
+    "twitter": "https://x.com/TakeASeat_INJ"
+  },
+  "description": "Take A Seat ($1MORE) steps away from the memecoin war. Born neutral in Switzerland and open to everyone. Built for the Long Table not for exit-liquidity theatre. Nobody has to buy to belong. There are already thousands of coins fighting for the front row."
+}

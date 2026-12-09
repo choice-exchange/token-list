@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "ETHBTCTrend",
+  "name": "ETHBTC Trend",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0x6b7f87279982d919Bbf85182DDeAB179B366D8f2"
+  },
+  "logo": "ethbtctrend.png"
+}

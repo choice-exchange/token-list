@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "PTIV0",
+  "name": "Pentiv Digital Mortgages",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1yd399ux0qwydh9aser43qllky260vj0edn4fww/papl0"
+  },
+  "logo": "ptiv0.png"
+}

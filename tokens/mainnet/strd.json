@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "STRD",
+  "name": "Stride",
+  "decimals": 6,
+  "forms": {
+    "bank": "ibc/3FDD002A3A4019B05A33D324B2F29748E77AF501BEA5C96D1F28B2D6755F9F25"
+  },
+  "logo": "strd.png",
+  "coingeckoId": "stride"
+}

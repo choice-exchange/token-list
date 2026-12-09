@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "DOT",
+  "name": "Polkadot",
+  "decimals": 10,
+  "forms": {
+    "bank": "ibc/624BA9DD171915A2B9EA70F69638B2CEA179959850C1A586F6C485498F29EDD4"
+  },
+  "logo": "dot.png",
+  "coingeckoId": "polkadot"
+}

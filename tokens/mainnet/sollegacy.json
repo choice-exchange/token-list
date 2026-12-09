@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "SOLlegacy",
+  "name": "Wrapped SOL (Wormhole)",
+  "decimals": 8,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj1sthrn5ep8ls5vzz8f9gp89khhmedahhdkqa8z3",
+    "cw20": "inj1sthrn5ep8ls5vzz8f9gp89khhmedahhdkqa8z3"
+  },
+  "logo": "sollegacy.png",
+  "coingeckoId": "solana",
+  "alike": [
+    "sol"
+  ]
+}

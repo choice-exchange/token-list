@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "PAIN",
+  "name": "Painite",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1u6j86hy6a2z0ksuhuh54x6kh532e7esdfjd2k7/PAIN"
+  },
+  "logo": "pain.png"
+}

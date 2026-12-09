@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "FET",
+  "name": "Artificial Superintelligence Alliance",
+  "decimals": 18,
+  "forms": {
+    "bank": "ibc/C1D3666F27EA64209584F18BC79648E0C1783BB6EEC04A8060E4A8E9881C841B"
+  },
+  "logo": "fet.png",
+  "coingeckoId": "fetch-ai"
+}

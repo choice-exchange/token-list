@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "NEPT",
+  "name": "Neptune",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1v3a4zznudwpukpr8y987pu5gnh4xuf7v36jhva/nept"
+  },
+  "logo": "nept.png",
+  "coingeckoId": "neptune-2"
+}

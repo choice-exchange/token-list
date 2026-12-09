@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "DRUGS",
+  "name": "DRUGS",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj178zy7myyxewek7ka7v9hru8ycpvfnen6xeps89/DRUGS",
+    "evm": "0x7F073F52051eEF8512519ee7A627F8db1cD63303"
+  },
+  "logo": "drugs.png"
+}

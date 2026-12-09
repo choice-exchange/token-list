@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "DINJ",
+  "name": "Demo INJ",
+  "decimals": 18,
+  "forms": {
+    "bank": "erc20:0xe1c64DDE0A990ac2435B05DCdac869a17fE06Bd2",
+    "evm": "0xe1c64DDE0A990ac2435B05DCdac869a17fE06Bd2"
+  },
+  "logo": "dinj.png"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "TINJ",
+  "name": "TINJ (Wormhole)",
+  "decimals": 8,
+  "forms": {
+    "bank": "factory/inj1hdvy6tl89llqy3ze8lv6mz5qh66sx9enn0jxg6/inj12sqy9uzzl3h3vqxam7sz9f0yvmhampcgesh3qw",
+    "cw20": "inj12sqy9uzzl3h3vqxam7sz9f0yvmhampcgesh3qw"
+  },
+  "logo": "tinj.png"
+}

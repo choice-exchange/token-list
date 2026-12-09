@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "AUTISM",
+  "name": "AUTISM",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj14lf8xm6fcvlggpa7guxzjqwjmtr24gnvf56hvz/autism"
+  },
+  "logo": "autism.png",
+  "coingeckoId": "autism"
+}

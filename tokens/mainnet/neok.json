@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "NEOK",
+  "name": "NEOKingdom DAO",
+  "decimals": 18,
+  "forms": {
+    "bank": "ibc/F6CC233E5C0EA36B1F74AB1AF98471A2D6A80E2542856639703E908B4D93E7C4"
+  },
+  "logo": "neok.png"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "USDCet",
+  "name": "USD Coin (Wormhole)",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj1q6zlut7gtkzknkk773jecujwsdkgq882akqksk",
+    "cw20": "inj1q6zlut7gtkzknkk773jecujwsdkgq882akqksk"
+  },
+  "logo": "usdcet.png",
+  "coingeckoId": "usd-coin",
+  "tags": [
+    "stablecoin"
+  ],
+  "alike": [
+    "axlusdc",
+    "usdc",
+    "usdclegacy",
+    "usdcnb"
+  ]
+}

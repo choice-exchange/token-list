@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "FOOL",
+  "name": "Foolscoin",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj155mtzkc0366gnudw9v6wyc7x37dprfcl8amtwz",
+    "cw20": "inj155mtzkc0366gnudw9v6wyc7x37dprfcl8amtwz"
+  },
+  "logo": "fool.png"
+}

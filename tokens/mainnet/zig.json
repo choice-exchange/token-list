@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "ZIG",
+  "name": "ZIGChain",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0xb2617246d0c6c0087f18703d576831899ca94f01"
+  },
+  "logo": "zig.png",
+  "coingeckoId": "zignaly"
+}

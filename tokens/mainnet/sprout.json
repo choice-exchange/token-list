@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "SPROUT",
+  "name": "Sprout",
+  "decimals": 18,
+  "forms": {
+    "bank": "erc20:0x503f2A7bAc1E2ff2800Aa92EdB82abeF0bFA631E",
+    "evm": "0x503f2A7bAc1E2ff2800Aa92EdB82abeF0bFA631E"
+  },
+  "logo": "sprout.png",
+  "links": {
+    "website": "https://sprout.fun",
+    "twitter": "https://x.com/sproutsomefun",
+    "telegram": "https://t.me/sproutfun"
+  },
+  "description": "The native token of Sprout, the token launchpad on Injective 🌱"
+}

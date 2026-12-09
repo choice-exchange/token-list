@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "CANTO",
+  "name": "Canto",
+  "decimals": 18,
+  "forms": {
+    "bank": "ibc/D91A2C4EE7CD86BBAFCE0FA44A60DDD9AFBB7EEB5B2D46C0984DEBCC6FEDFAE8"
+  },
+  "logo": "canto.png",
+  "coingeckoId": "canto"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "AAVE",
+  "name": "Aave",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9"
+  },
+  "logo": "aave.png",
+  "coingeckoId": "aave"
+}

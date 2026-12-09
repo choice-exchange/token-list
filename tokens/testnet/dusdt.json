@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "DUSDT",
+  "name": "Demo Tether",
+  "decimals": 6,
+  "forms": {
+    "bank": "erc20:0x719fF496ddf37C56F2A958676f630f417a4084aa",
+    "evm": "0x719fF496ddf37C56F2A958676f630f417a4084aa"
+  },
+  "logo": "dusdt.png",
+  "tags": [
+    "stablecoin"
+  ]
+}

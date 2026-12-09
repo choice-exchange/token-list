@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "INJX",
+  "name": "Injex Finance",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj104h3hchl7ws8lp78zpvrunvsjdwfjc02r5d0fp/injx"
+  },
+  "logo": "injx.png",
+  "coingeckoId": "injex-finance"
+}

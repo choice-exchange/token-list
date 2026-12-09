@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "UPHOTON",
+  "name": "Cosmos Testnet",
+  "decimals": 6,
+  "forms": {
+    "bank": "ibc/48BC9C6ACBDFC1EBA034F1859245D53EA4BF74147189D66F27C23BF966335DFB"
+  },
+  "logo": "uphoton.png"
+}

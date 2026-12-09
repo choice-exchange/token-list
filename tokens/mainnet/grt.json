@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "GRT",
+  "name": "Graph Token",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0xc944E90C64B2c07662A292be6244BDf05Cda44a7"
+  },
+  "logo": "grt.png",
+  "coingeckoId": "the-graph"
+}

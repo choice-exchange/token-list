@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "XBX",
+  "name": "BurnX",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0x080B12E80C9b45e97C23b6ad10a16B3e2a123949"
+  },
+  "logo": "xbx.png"
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "QUNT",
+  "name": "Injective Quants",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj127l5a2wmkyvucxdlupqyac3y0v6wqfhq03ka64/qunt",
+    "evm": "0x4a40d6a95f5F7a2990a36B7534df0e215F25d457"
+  },
+  "logo": "qunt.png",
+  "coingeckoId": "injective-quants"
+}

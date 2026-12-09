@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "HDRO",
+  "name": "Hydro",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1etz0laas6h7vemg3qtd67jpr6lh8v7xz7gfzqw/hdro",
+    "evm": "0x7ca7E7374bD63c4A5e83a3F7ac229c7797812D81"
+  },
+  "logo": "hdro.png",
+  "coingeckoId": "hydro-protocol-2"
+}

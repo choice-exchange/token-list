@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "USDCnb",
+  "name": "USD Coin (Noble)",
+  "decimals": 6,
+  "forms": {
+    "bank": "ibc/2CBC2EA121AE42563B08028466F37B600F2D7D4282342DE938283CC3FB2BC00E",
+    "evm": "0x2a25fbD67b3aE485e461fe55d9DbeF302B7D3989"
+  },
+  "logo": "usdcnb.png",
+  "coingeckoId": "usd-coin",
+  "tags": [
+    "stablecoin"
+  ],
+  "alike": [
+    "axlusdc",
+    "usdc",
+    "usdcet",
+    "usdclegacy"
+  ]
+}

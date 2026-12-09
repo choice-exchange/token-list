@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "XIII",
+  "name": "XIIICOIN",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj18flmwwaxxqj8m8l5zl8xhjrnah98fcjp3gcy3e/XIII",
+    "evm": "0xb916A5852F9E52fEC2e5ca89792fba36Bf917900"
+  },
+  "logo": "xiii.png",
+  "coingeckoId": "xiiicoin"
+}

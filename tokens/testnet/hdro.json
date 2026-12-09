@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "HDRO",
+  "name": "Hydro",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj1pk7jhvjj2lufcghmvr7gl49dzwkk3xj0uqkwfk/hdro"
+  },
+  "logo": "hdro.png"
+}

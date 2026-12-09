@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "SKIBI",
+  "name": "SKIBIDI",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj13j2rpnlwl30c02d4pzukykwfeyyhelvry9cqte/shroom_13_f9ac767ba1df1fec",
+    "evm": "0xfd02f6313a15327C5cc2285c8182ebb615250974"
+  },
+  "logo": "skibi.png",
+  "tags": [
+    "launchpad"
+  ],
+  "links": {
+    "website": "https://x.com/LlcRyuken48881",
+    "twitter": "https://x.com/LlcRyuken48881",
+    "telegram": "https://t.me/SKIBIDI_0369"
+  },
+  "description": "While everyone else was busy printing dog coins and cat coins, we said fuck it — we're launching the one that breaks the timeline. Born from pure chaos, internet degeneracy, and the collective brainrot of 2026. No fake utility. No boring roadmap."
+}

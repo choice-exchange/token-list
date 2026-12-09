@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "GINGER",
+  "name": "GINGER",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj172ccd0gddgz203e4pf86ype7zjx573tn8g0df9/GINGER"
+  },
+  "logo": "ginger-factory.png",
+  "coingeckoId": "ginger",
+  "alike": [
+    "ginger-pad"
+  ]
+}

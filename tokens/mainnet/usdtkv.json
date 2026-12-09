@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "USDTkv",
+  "name": "Tether (Kava)",
+  "decimals": 6,
+  "forms": {
+    "bank": "ibc/4ABBEF4C8926DDDB320AE5188CFD63267ABBCEFC0583E4AE05D6E5AA2401DDAB"
+  },
+  "logo": "usdtkv.png",
+  "coingeckoId": "tether",
+  "tags": [
+    "stablecoin"
+  ],
+  "alike": [
+    "usdt"
+  ]
+}

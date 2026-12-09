@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "USDT",
+  "name": "Tether",
+  "decimals": 6,
+  "forms": {
+    "bank": "peggy0x87aB3B4C8661e07D6372361211B96ed4Dc36B1B5",
+    "evm": "0xaDC7bcB5d8fe053Ef19b4E0C861c262Af6e0db60"
+  },
+  "logo": "usdt.png",
+  "tags": [
+    "stablecoin"
+  ]
+}

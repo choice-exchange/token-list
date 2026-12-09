@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "SOL",
+  "name": "Solana",
+  "decimals": 8,
+  "decimalsNote": "SOL has 9 decimals on Solana; Wormhole carries it at 8, its cap.",
+  "forms": {
+    "bank": "ibc/A8B0B746B5AB736C2D8577259B510D56B8AF598008F68041E3D634BCDE72BE97"
+  },
+  "logo": "sol.png",
+  "coingeckoId": "solana",
+  "alike": [
+    "sollegacy"
+  ]
+}

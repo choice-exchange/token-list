@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "USDe",
+  "name": "Ethena USDe",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0x4c9EDD5852cd905f086C759E8383e09bff1E68B3"
+  },
+  "logo": "usde.png",
+  "coingeckoId": "ethena-usde",
+  "tags": [
+    "stablecoin"
+  ]
+}

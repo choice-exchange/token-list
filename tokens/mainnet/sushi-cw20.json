@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "SUSHI",
+  "name": "Sushi Token",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj1n73yuus64z0yrda9hvn77twkspc4uste9j9ydd",
+    "cw20": "inj1n73yuus64z0yrda9hvn77twkspc4uste9j9ydd"
+  },
+  "logo": "sushi-cw20.png",
+  "coingeckoId": "sushi",
+  "alike": [
+    "sushi"
+  ]
+}

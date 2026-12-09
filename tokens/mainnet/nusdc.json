@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "nUSDC",
+  "name": "Neptune Receipt USDC",
+  "decimals": 6,
+  "forms": {
+    "bank": "factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj1dafy7fv7qczzatd98dv8hekx6ssckrflswpjaz",
+    "cw20": "inj1dafy7fv7qczzatd98dv8hekx6ssckrflswpjaz"
+  },
+  "logo": "nusdc.png"
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "APE",
+  "name": "Ape Coin",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0x44C21afAaF20c270EBbF5914Cfc3b5022173FEB7"
+  },
+  "logo": "ape.png"
+}

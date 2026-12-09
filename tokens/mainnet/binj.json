@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "bINJ",
+  "name": "BackBone Labs LST",
+  "decimals": 18,
+  "decimalsNote": "No chain states them: its bank metadata is empty. 18 per injective-lists and Choice v1, as for the INJ it stakes.",
+  "forms": {
+    "bank": "factory/inj1dxp690rd86xltejgfq2fa7f2nxtgmm5cer3hvu/bINJ"
+  },
+  "logo": "binj.png",
+  "tags": [
+    "liquid-staking"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "SUSHI",
+  "name": "SushiSwap",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0x6B3595068778DD592e39A122f4f5a5cF09C90fE2"
+  },
+  "logo": "sushi.png",
+  "coingeckoId": "sushi",
+  "alike": [
+    "sushi-cw20"
+  ]
+}

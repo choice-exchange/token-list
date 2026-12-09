@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "MOTION",
+  "name": "MOTION",
+  "decimals": 18,
+  "forms": {
+    "bank": "factory/inj13j2rpnlwl30c02d4pzukykwfeyyhelvry9cqte/shroom_0_3b4d31d5571b97db",
+    "evm": "0x7a1C36f34e43014EfD5E08ead6f99118BC1ACA20"
+  },
+  "logo": "motion.png",
+  "tags": [
+    "launchpad"
+  ],
+  "links": {
+    "website": "https://motionism.xyz/",
+    "twitter": "https://x.com/motionismxyz",
+    "telegram": "https://t.me/motionismxyz"
+  },
+  "description": "nothing happens until something moves."
+}

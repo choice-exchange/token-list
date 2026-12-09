@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "TIA",
+  "name": "Celestia",
+  "decimals": 6,
+  "forms": {
+    "bank": "ibc/F51BB221BAA275F2EBF654F70B005627D7E713AFFD6D86AFD1E43CAA886149F4",
+    "evm": "0x55Fc9143D584FD327306Bf09e9267703E1Bc489e"
+  },
+  "logo": "tia.png",
+  "coingeckoId": "celestia"
+}

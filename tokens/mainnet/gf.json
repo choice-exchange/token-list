@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "GF",
+  "name": "GuildFi",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0xAaEf88cEa01475125522e117BFe45cF32044E238"
+  },
+  "logo": "gf.png",
+  "coingeckoId": "guildfi"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "APP",
+  "name": "Moon App",
+  "decimals": 18,
+  "forms": {
+    "bank": "peggy0xC5d27F27F08D1FD1E3EbBAa50b3442e6c0D50439"
+  },
+  "logo": "app.png",
+  "coingeckoId": "moon-app"
+}

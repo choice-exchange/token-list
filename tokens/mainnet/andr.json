@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "ANDR",
+  "name": "Andromeda",
+  "decimals": 6,
+  "forms": {
+    "bank": "ibc/61FA42C3F0B0F8768ED2CE380EDD3BE0E4CB7E67688F81F70DE9ECF5F8684E1E"
+  },
+  "logo": "andr.png",
+  "coingeckoId": "andromeda-2"
+}

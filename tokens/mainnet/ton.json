@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "TON",
+  "name": "Toncoin",
+  "decimals": 9,
+  "forms": {
+    "bank": "peggy0x582d872A1B094FC48F5DE31D3B73F2D9bE47def1"
+  },
+  "logo": "ton.png",
+  "coingeckoId": "the-open-network"
+}

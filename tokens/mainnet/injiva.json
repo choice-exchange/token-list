@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "INJIVA",
+  "name": "Injective Waifu - INJIVA",
+  "decimals": 18,
+  "forms": {
+    "bank": "erc20:0xc3dD627938376fFe1a0a11b1E8F9ab8B61D8ACcF",
+    "evm": "0xc3dD627938376fFe1a0a11b1E8F9ab8B61D8ACcF"
+  },
+  "logo": "injiva.png",
+  "links": {
+    "twitter": "https://x.com/Injiva_uwu"
+  },
+  "description": "Born from the heart of Injective, INJIVA travels across the multiverse, protecting builders, traders, and degens alike. With her cat ears tuned to every on-chain signal, she can sense opportunities before they happen."
+}

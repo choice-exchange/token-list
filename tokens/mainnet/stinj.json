@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "stINJ",
+  "name": "Stride Staked INJ",
+  "decimals": 18,
+  "forms": {
+    "bank": "ibc/AC87717EA002B0123B10A05063E69BCA274BA2C44D842AEEB41558D2856DCE93",
+    "evm": "0x5965AeAe85F895403020FB92b845Edc51757f940"
+  },
+  "logo": "stinj.png",
+  "coingeckoId": "stride-staked-injective",
+  "tags": [
+    "liquid-staking"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "USDC",
+  "name": "USD Coin",
+  "decimals": 6,
+  "forms": {
+    "bank": "erc20:0x0C382e685bbeeFE5d3d9C29e29E341fEE8E84C5d",
+    "evm": "0x0C382e685bbeeFE5d3d9C29e29E341fEE8E84C5d"
+  },
+  "logo": "usdc.png",
+  "tags": [
+    "stablecoin"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/token.schema.json",
+  "tier": "verified",
+  "symbol": "wBTC",
+  "name": "Wrapped Bitcoin",
+  "decimals": 8,
+  "forms": {
+    "bank": "peggy0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599"
+  },
+  "logo": "wbtc.png",
+  "coingeckoId": "wrapped-bitcoin"
+}
